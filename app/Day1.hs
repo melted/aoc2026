@@ -21,7 +21,6 @@ solve1 x = product top3
 
 solve2 x = product bottom3
   where
-    h = histogram x
     bottom3 = map fst $ take 3 $ sortedAssocs x
 
 main :: IO ()
