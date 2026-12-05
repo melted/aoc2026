@@ -26,9 +26,6 @@ solve2 d = sum $ map (numSquares2 m) (S.toList m)
   where
     (_, _, m) = parseInput d
 
-
-test3 = ".#...\n....#\n.....\n#....\n...#.\n"
-
 main = do
   d <- readFile "input/input3.txt"
   print (solve testData)
